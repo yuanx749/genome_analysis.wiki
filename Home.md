@@ -54,9 +54,7 @@ DNA sequencing data, RNA sequencing data
 genome_analysis
 ├── analyses
 │   ├── 01_genome_assembly
-│   ├── 02_assembly_quality_assessment
-│   ├── genome_assembly
-│   └── slurm-8422040.out
+│   └── 02_assembly_quality_assessment
 ├── code
 │   ├── pacbio_assembly.sh
 │   ├── quast.sh
