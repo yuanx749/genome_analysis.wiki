@@ -29,7 +29,7 @@ PacBio DNA long-read sequencing data, Illumina RNA paired end sequencing data, i
    - blastp
 5. RNA-seq reads preprocessing: trimming + quality check (before and after)
    - FastQC
-   - Trimmomatic **15min per file**
+   - Trimmomatic ~ **15min per file**
 6. Mapping and counting RNA-seq reads, and analysing differential expression
    - BWA ~ **5 hours**
    - Htseq ~ **8 hours**
@@ -95,9 +95,9 @@ genome_analysis/
 - Genome annotation by Prokka
    - input: ~/genome_analysis/analyses/01_genome_assembly/01-lfts-pacbio/lfts.contigs.fasta
    - output: ~/genome_analysis/analyses/03_genome_annotation/01-prokka
-### 4/12
 - RNA-seq reads quality check before trimming by FastQC
    - input: ~/genome_analysis/data/RNA_raw_data/
    - output: ~/genome_analysis/analyses/04_rna_preprocessing/01-fastqc
+### 4/12
 - RNA-seq trimming by Trimmomatic
    - the trimlog file is too large
