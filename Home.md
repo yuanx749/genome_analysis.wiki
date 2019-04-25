@@ -25,8 +25,7 @@ PacBio DNA long-read sequencing data, Illumina RNA paired end sequencing data, i
    - Prokka
    - eggNOGmapper
 4. Synteny comparison with a closely related genome
-   - PhyloPhlan
-   - blastp
+   - blast
 5. RNA-seq reads preprocessing: trimming + quality check (before and after)
    - FastQC
    - Trimmomatic ~ **15min per file**
@@ -58,19 +57,26 @@ genome_analysis/
 │   ├── 01_genome_assembly
 │   │   └── 01-lfts-pacbio
 │   ├── 02_assembly_quality_assessment
-│   │   └── 01-quast
+│   │   ├── 01-quast
+│   │   └── 02-mummer
 │   ├── 03_genome_annotation
 │   │   └── 01-prokka
 │   ├── 04_rna_preprocessing
 │   │   ├── 01-fastqc
-│   │   └── 02-trimmomatic
+│   │   ├── 02-trimmomatic
+│   │   └── 03-fastqc
+│   ├── 05_rna_mapping
+│   │   └── 01_bwa
 │   └── slurm-8422040.out
 ├── code
+│   ├── bwa.sh
 │   ├── canu.sh
 │   ├── fastqc1.sh
+│   ├── fastqc2.sh
 │   ├── fastqc.sh
 │   ├── prokka.sh
 │   ├── quast.sh
+│   ├── slurm-8607502.out
 │   └── trimmometric.sh
 ├── data
 │   ├── DNA_raw_data -> /proj/g2019003/nobackup/private/3_Christel_2017/DNA_raw_data
@@ -82,7 +88,8 @@ genome_analysis/
 ## Logs
 ### 4/4
 - Draft preliminary project plan
-- Create soft links to data in the project folders.
+- Understand the data
+- Create soft links to data in the project folders
 - Genome assembly by Canu
   - input: ~/genome_analysis/data/DNA_raw_data/
   - output: ~/genome_analysis/analyses/01_genome_assembly/01-lfts-pacbio/
@@ -90,14 +97,34 @@ genome_analysis/
 - Organize working directory
 - Assembly quality check by Quast
   - input: ~/genome_analysis/analyses/01_genome_assembly/01-lfts-pacbio/lfts.contigs.fasta
-  - output: ~/genome_analysis/analyses/02_assembly_quality_assessment/01-quast
+  - reference: ~/genome_analysis/data/reference/OBMB01.fasta
+  - output: ~/genome_analysis/analyses/02_assembly_quality_assessment/01-quast/
 ### 4/11
 - Genome annotation by Prokka
    - input: ~/genome_analysis/analyses/01_genome_assembly/01-lfts-pacbio/lfts.contigs.fasta
-   - output: ~/genome_analysis/analyses/03_genome_annotation/01-prokka
+   - output: ~/genome_analysis/analyses/03_genome_annotation/01-prokka/
 - RNA-seq reads quality check before trimming by FastQC
    - input: ~/genome_analysis/data/RNA_raw_data/
-   - output: ~/genome_analysis/analyses/04_rna_preprocessing/01-fastqc
-### 4/12
+   - output: ~/genome_analysis/analyses/04_rna_preprocessing/01-fastqc/
 - RNA-seq trimming by Trimmomatic
-   - the trimlog file is too large
+   - the trimlog file and trimming results files are too large
+   - input: ~/genome_analysis/data/RNA_raw_data/
+   - output: ~/genome_analysis/analyses/04_rna_preprocessing/02-trimmomatic/
+### 4/12
+- Assembly quality check by MUMmer
+  - input: ~/genome_analysis/analyses/01_genome_assembly/01-lfts-pacbio/lfts.contigs.fasta
+  - reference: ~/genome_analysis/data/reference/OBMB01.fasta
+  - output: ~/genome_analysis/analyses/02_assembly_quality_assessment/02-mummer/
+- RNA-seq reads quality check after trimming by FastQC
+   - input: ~/genome_analysis/data/RNA_trimmed_reads/
+   - output: ~/genome_analysis/analyses/04_rna_preprocessing/03-fastqc/
+### 4/24
+- RNA mapping by BWA
+   - input: ~/genome_analysis/data/RNA_trimmed_reads/
+   - output: ~/genome_analysis/analyses/05_rna_mapping/01_bwa/
+### 4/25
+- Functional annotation by eggNOGmapper (online)
+- Synteny comparison with closely related genome by blast
+   ~/genome_analysis/analyses/01_genome_assembly/01-lfts-pacbio/lfts.contigs.fasta
+   [Leptospirillum ferriphilum ML-04](https://www.ncbi.nlm.nih.gov/genome/11584?genome_assembly_id=173696)
+   [Leptospirillum ferriphilum YSK](https://www.ncbi.nlm.nih.gov/genome/11584?genome_assembly_id=59538)
