@@ -38,7 +38,6 @@ PacBio DNA long-read sequencing data, Illumina RNA paired end sequencing data, i
    - Artemis
 #### Extra
 1. Assembly refinement and comparison with other software
-   - SPAdes should not be used if only PacBio reads are available
 2. Annotation refinement (verification and improvement)
 3. Analysis of metabolic and other functional capabilities
 4. Comparative genomics: comparison of genes in common with 1 or more species
@@ -107,9 +106,9 @@ genome_analysis/
    - input: ~/genome_analysis/data/RNA_raw_data/
    - output: ~/genome_analysis/analyses/04_rna_preprocessing/01-fastqc/
 - RNA-seq trimming by Trimmomatic
-   - the trimlog file and trimming results files are too large
    - input: ~/genome_analysis/data/RNA_raw_data/
    - output: ~/genome_analysis/analyses/04_rna_preprocessing/02-trimmomatic/
+   - the trimlog file and trimming results files are too large, so remove them and use provided data instead
 ### 4/12
 - Assembly quality check by MUMmer
   - input: ~/genome_analysis/analyses/01_genome_assembly/01-lfts-pacbio/lfts.contigs.fasta
@@ -124,7 +123,15 @@ genome_analysis/
    - output: ~/genome_analysis/analyses/05_rna_mapping/01_bwa/
 ### 4/25
 - Functional annotation by eggNOGmapper (online)
-- Synteny comparison with closely related genome by blast
-   ~/genome_analysis/analyses/01_genome_assembly/01-lfts-pacbio/lfts.contigs.fasta
-   [Leptospirillum ferriphilum ML-04](https://www.ncbi.nlm.nih.gov/genome/11584?genome_assembly_id=173696)
+   - input: ~/genome_analysis/analyses/03_genome_annotation/01-prokka/lfts.gff
+   - output: ~/genome_analysis/analyses/03_genome_annotation/02-emapper/lfts.faa.emapper.annotations
+- Synteny comparison with closely related genome by blast \
+   ~/genome_analysis/analyses/01_genome_assembly/01-lfts-pacbio/lfts.contigs.fasta \
+   [Leptospirillum ferriphilum ML-04](https://www.ncbi.nlm.nih.gov/genome/11584?genome_assembly_id=173696) \
    [Leptospirillum ferriphilum YSK](https://www.ncbi.nlm.nih.gov/genome/11584?genome_assembly_id=59538)
+### 5/2
+- Discard half of bam files because of duplicates, around 3GB of one file
+- Read counting by Htseq
+   - input: ~/genome_analysis/analyses/05_rna_mapping/01_bwa/ \
+   ~/genome_analysis/analyses/05_rna_mapping/02_htseq/lfts.gff
+   - output: ~/genome_analysis/analyses/05_rna_mapping/02_htseq/
