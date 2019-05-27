@@ -1,2 +1,12 @@
 - [Project plan](https://github.com/yuanx749/genome_analysis/wiki/Project-plan)
+- Analyses
+  - [Assembly](https://github.com/yuanx749/genome_analysis/wiki/Assembly)
+  - [Assembly quality assessment](https://github.com/yuanx749/genome_analysis/wiki/Assembly-quality-assessment)
+  - [Synteny comparison](https://github.com/yuanx749/genome_analysis/wiki/Synteny-comparison)
+  - [Annotation](https://github.com/yuanx749/genome_analysis/wiki/Annotation)
+  - [RNA preprocessing](https://github.com/yuanx749/genome_analysis/wiki/RNA-preprocessing)
+  - [RNA mapping and counting](https://github.com/yuanx749/genome_analysis/wiki/RNA-mapping-and-counting)
+  - [Functional analysis](https://github.com/yuanx749/genome_analysis/wiki/Functional-analysis)
+  - [Differential analysis](https://github.com/yuanx749/genome_analysis/wiki/Differential-analysis)
+  - [Deeper differential analysis](https://github.com/yuanx749/genome_analysis/wiki/Deeper-differential-analysis)
 - [Log](https://github.com/yuanx749/genome_analysis/wiki/Logs)
