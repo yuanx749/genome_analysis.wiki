@@ -2,7 +2,8 @@
 ## Paper
 [Multi-omics reveal the lifestyle of the acidophilic, mineral-oxidizing model species Leptospirillum ferriphilum T](https://aem.asm.org/content/84/3/e02091-17)
 - A new sequenced genome of L.ferriphilum type strain (species described for the first time) was presented
-- RNA sequencing in continuous culture and batch bioleaching (extraction of metals from ores) culture elucidated adaptations to mineral environment
+- RNA sequencing in continuous culture and batch bioleaching culture elucidated adaptations to mineral environment
+  - Bioleaching: extraction of metals from ores through organisms, techniques that present sustainable and environmentally friendly alternatives to traditional methods, recovery of copper from CuFeS2
 ## Plan
 ### Overview
 #### Goals
@@ -14,7 +15,7 @@ Reproduce the work of the paper, and answer additional questions
 #### Hypothesis
 Similar results to the original paper will be obtained
 #### Sample
-Leptospirillum ferriphilum type strain, an acidophilic bacteria
+Leptospirillum ferriphilum type strain, an iron oxidizing bacteria
 #### Data
 - PacBio DNA long-read sequencing data, in fastq format
 - Illumina RNA paired end sequencing data, from 5 samples, each with 2 technical replicates, in fastq format
@@ -81,10 +82,8 @@ genome_analysis/
 ├── code
 │   ├── bwa.sh
 │   ├── canu.sh
-│   ├── eggnogmapper.sh
 │   ├── fastqc1.sh
 │   ├── fastqc2.sh
-│   ├── fastqc.sh
 │   ├── htseq.sh
 │   ├── prokka.sh
 │   ├── quast.sh
