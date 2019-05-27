@@ -33,4 +33,5 @@ mummerplot \
 ## Results and discussion
 The [report](https://htmlpreview.github.io/?https://raw.githubusercontent.com/yuanx749/genome_analysis/master/res/01-quast/report.html) of QUAST shows the assembly is of high quality. The GC content of my assembly is 54.22%, and the one of the paper is 54.19%. 
 ![QUAST](https://github.com/yuanx749/genome_analysis/blob/master/res/quast.png)
+![mummer](https://github.com/yuanx749/genome_analysis/blob/master/res/out.png)
 In the dotplot, the forward and reverse matches are displayed red and blue respectively. Perfect alignment will display as a red diagonal. Typically, the pattern in the graph indicates relocation. However, since prokaryotic genome is circular, and the beginning can be selected arbitrarily, these two assemblies are consistent with each other.
