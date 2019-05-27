@@ -40,5 +40,6 @@ The main purpose of trimming is to remove adapters which will lead to mapping er
 - Forward Only Surviving: 2433801 (10.02%) 
 - Reverse Only Surviving: 10914 (0.04%) 
 - Dropped: 40543 (0.17%)
+
 ![FastQC](https://github.com/yuanx749/genome_analysis/blob/master/res/before.png)
 ![FastQC](https://github.com/yuanx749/genome_analysis/blob/master/res/after.png)
