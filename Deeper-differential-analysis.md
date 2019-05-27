@@ -14,3 +14,5 @@ Among the differences observed between continuous and bioleaching cultures, some
 It is surprising that genes relate to oxidative stress response exhibit more transcript counts in continuous culture than mineral culture, since they are supposed to mitigate the damage of ROS produced at mineral surface.
 
 The results above are all consistent with the results from the paper.
+
+![paper](https://github.com/yuanx749/genome_analysis/blob/master/res/zam0031882910004.jpg)
