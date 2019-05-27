@@ -9,4 +9,4 @@
   - [Functional analysis](https://github.com/yuanx749/genome_analysis/wiki/Functional-analysis)
   - [Differential analysis](https://github.com/yuanx749/genome_analysis/wiki/Differential-analysis)
   - [Deeper differential analysis](https://github.com/yuanx749/genome_analysis/wiki/Deeper-differential-analysis)
-- [Log](https://github.com/yuanx749/genome_analysis/wiki/Logs)
+- [Logs](https://github.com/yuanx749/genome_analysis/wiki/Logs)
