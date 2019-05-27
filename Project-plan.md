@@ -97,3 +97,5 @@ genome_analysis/
 │   └── RNA_trimmed_reads -> /proj/g2019003/nobackup/private/3_Christel_2017/RNA_trimmed_reads
 └── README.md
 ```
+### Workflow
+![workflow](https://github.com/yuanx749/genome_analysis/blob/master/res/workflow.png)
