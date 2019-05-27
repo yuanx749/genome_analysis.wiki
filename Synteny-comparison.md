@@ -9,4 +9,5 @@ blastn -query ysk.fna -out lfts_ysk.crunch -db lfts -outfmt 6
 ```
 - -outfmt 6 is required for ACT
 ## Results and discussion
+![ACT](https://github.com/yuanx749/genome_analysis/blob/master/res/act.png)
 The sequence in the middle is my contigs.fasta. Considering the circular feature of the genome, the first contig aligns well with both ML-04 and YSK. The size of contig 1 is larger and a new region is presented.
