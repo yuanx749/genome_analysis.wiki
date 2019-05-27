@@ -4,6 +4,10 @@
 
 After loading the data, DESeq analysis was ran. 15 genes with smallest adjusted p value and 15 genes with largest absolute log2 fold change are selected to plot heatmaps, showing the most differentially expressed genes in 2 conditions.
 ## Results and discussion
+
+![heatmap1](https://github.com/yuanx749/genome_analysis/blob/master/res/Rplot1.png)
+![heatmap2](https://github.com/yuanx749/genome_analysis/blob/master/res/Rplot2.png)
+
 From the heatmaps, we can pick some genes and refer to annotation files to discuss their biological interpretations. Some are hypothetical proteins, others indicate clear adaptions to the mineral environment.
 - LFTS_00351, LFT2_00353, LFTS_01814, LFTS_01815, LFTS_01816 are related to cation efflux system
 - LFTS_00655, LFTS_00656, LFTS_01081, LFTS_01087, LFTS_01089 are related to flagella
