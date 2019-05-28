@@ -4,7 +4,7 @@ In order to perform differential analysis on transcriptome sequencing data, prep
 
 Read mapping to CDS was counted with [**HTSeq**](https://htseq.readthedocs.io/en/release_0.9.1/count.html#count). Raw counts for the CDS features of continuous and batch culture samples were subjected to differential analysis in the next stage.
 
-In the original paper, bowtie2 and featureCounts were used instead.
+In the original paper, **bowtie2** and **featureCounts** were used instead.
 ### BWA
 Commands:
 ```bash
@@ -23,7 +23,7 @@ samtools sort -n -o $file.bam -
 ```
 - -t: number of threads
 
-In the samtools command, -n was chosen to sort by read names rather than by chromosomal coordinates, because the default order option in HTSeq is name, in order to save memory. If sorted by position, during the running of HTSeq, read alignments whose mate alignment have not yet been seen are kept in a buffer in memory until the mate is found.
+In the samtools command, -n was chosen to **sort by read names** rather than by chromosomal coordinates, because the default order option in HTSeq is name, in order to save memory. If sorted by position, during the running of HTSeq, read alignments whose mate alignment have not yet been seen are kept in a buffer in memory until the mate is found.
 ### HTSeq
 For each bam file:
 ```bash
@@ -37,7 +37,7 @@ htseq-count -f bam -s reverse -t CDS -i ID \
 - -t: feature type (3rd column in GFF file) to be used
 - -i: GFF attribute to be used as feature ID
 
-Library preparation was performed with the Illumina TruSeq Stranded total RNA kit. According to this [document](https://support.illumina.com/content/dam/illumina-support/documents/documentation/chemistry_documentation/samplepreps_truseq/truseq-stranded-total-rna-workflow/truseq-stranded-total-rna-workflow-reference-1000000040499-00.pdf), the first read is mapped to the non-coding strand, and the second read is mapped to the coding strand. As a result, -s reverse was used in my code. This was also consistent with the setting in the paper. In featureCounts, -s 2 option was used to mean reversely stranded.
+Library preparation was performed with the Illumina TruSeq Stranded total RNA kit. According to this [document](https://support.illumina.com/content/dam/illumina-support/documents/documentation/chemistry_documentation/samplepreps_truseq/truseq-stranded-total-rna-workflow/truseq-stranded-total-rna-workflow-reference-1000000040499-00.pdf), the first read is mapped to the non-coding strand, and the second read is mapped to the coding strand. As a result, **-s reverse** was used in my code. This was also consistent with the setting in the paper. In featureCounts, **-s 2** option was used to mean reversely stranded, counting only the reads mapped to the correct strand.
 
 I discovered that the techinal replicates files of RNA reads were actually identical, so I discarded half of the BAM files (around 3GB of one file) to save space.
 ## Results and discussion
