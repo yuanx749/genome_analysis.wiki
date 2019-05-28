@@ -1,6 +1,8 @@
 # Deeper analysis of the differential expression results
 After grouping genes into functional categories, we can investigate the differential expression of RNA transcripts in each systems between continuous and mineral cultures, and compare with the results in the paper.
 
+Here is a [table](https://github.com/yuanx749/genome_analysis/blob/master/res/table4.csv) with columns of predicted gene names for specific inspection.
+
 Volcano plot combines the statistical significance and the magnitude of change for visual identification of meaningful points. The horizontal dashed line shows adjusted p values equals to 0.05 with points above having padj < 0.05.
 
 ![volcano1](https://github.com/yuanx749/genome_analysis/blob/master/res/Rplot3.png)
