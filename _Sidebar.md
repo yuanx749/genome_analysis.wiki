@@ -7,6 +7,6 @@
   - [RNA preprocessing](https://github.com/yuanx749/genome_analysis/wiki/RNA-preprocessing)
   - [RNA mapping and counting](https://github.com/yuanx749/genome_analysis/wiki/RNA-mapping-and-counting)
   - [Differential analysis](https://github.com/yuanx749/genome_analysis/wiki/Differential-analysis)
-  - [Functional analysis](https://github.com/yuanx749/genome_analysis/wiki/Functional-analysis)
-  - [Deeper differential analysis](https://github.com/yuanx749/genome_analysis/wiki/Deeper-differential-analysis)
+  - [Functional analysis (extra)](https://github.com/yuanx749/genome_analysis/wiki/Functional-analysis)
+  - [Deeper differential analysis (extra)](https://github.com/yuanx749/genome_analysis/wiki/Deeper-differential-analysis)
 - [Logs](https://github.com/yuanx749/genome_analysis/wiki/Logs)
