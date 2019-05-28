@@ -4,6 +4,7 @@
 
 After loading the data, DESeq analysis ([script](https://github.com/yuanx749/genome_analysis/blob/master/code/deseq2.R)) was ran. 15 genes with smallest adjusted p value and 15 genes with largest absolute log2 fold change are selected to plot heatmaps, showing the most differentially expressed genes in 2 conditions.
 ## Results and discussion
+The result table containing all the genes can be seen [here](https://github.com/yuanx749/genome_analysis/blob/master/res/table3.csv).
 
 ![heatmap1](https://github.com/yuanx749/genome_analysis/blob/master/res/Rplot1.png)
 ![heatmap2](https://github.com/yuanx749/genome_analysis/blob/master/res/Rplot2.png)
