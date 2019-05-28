@@ -1,6 +1,6 @@
 # Genome annotation
 ## Method
-[**Prokka**](https://github.com/tseemann/prokka), a pipeline for annotation of prokaryotic genomes was used to perform both structural and functional annotation. The output predicted protein sequence file was uploaded to [**EggNOGmapper**](http://eggnogdb.embl.de/#/app/emapper), a web server based on fast orthology prediction, for additional functional annotation. I also played around with Maker2 on eukaryotes data from my classmate. The result was tricky so I decided not to use on my data.
+[**Prokka**](https://github.com/tseemann/prokka), a pipeline for annotation of prokaryotic genomes was used to perform both structural and functional annotation. The output predicted protein sequence file was uploaded to [**EggNOGmapper**](http://eggnogdb.embl.de/#/app/emapper), a web server based on fast orthology prediction, for additional functional annotation. I also played around with **Maker2** on eukaryotes data from my classmate. The result was tricky so I decided not to use on my data.
 ### Prokka
 Command:
 ```bash
@@ -21,7 +21,7 @@ prokka \
 - --gram: my sample is gram-negative bacteria
 - --force: force overwriting existing output folder
 ## Results and discussion
-The number of predicted genes and CDS are similar to the numbers from the paper. However, around half of my prediction are hypothetical proteins. The authors also used Prokka for annotation. Their construction of a custom genus database of related genomes when using Prokka could be the reason to produce only 521 hypothetical proteins.
+The number of predicted genes and CDS are similar to the numbers from the paper. However, around half of my prediction are hypothetical proteins. The authors also used Prokka for annotation. Their construction of a **custom genus database** of related genomes when using Prokka could be the reason to produce only 521 hypothetical proteins.
 
 |               | Project  | Paper |
 | :-----------: |:--------:| :----:|
