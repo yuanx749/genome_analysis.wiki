@@ -16,3 +16,17 @@ From the heatmaps, we can pick some genes and refer to annotation files to discu
 They are upregulated in mineral culture with large magnitude compared to continuous culture. It is reasonable since growth on mineral comes with a high exposure of cells to heavy metals such as copper. The bacterial need efflux pump to mitigate the detrimental effect of heavy metals.
 
 Rapid attachment to the mineral surface is critical in biomining. Bacterial use flagella to move and sense chemicals outside the cell. Hence the upregulation of genes involving the synthesis and function of flagella is helpful for biofilm formation on the ore surface.
+## Q & A
+### Expression analyses
+1. If your expression results differ from those in the published article, why could it be?
+- It could be due to low assembly quality, inaccurate annotations, mapping errors, lack of normalization.
+2. How do the different samples and replicates cluster together?
+- They are cluster together by similarity, which is represented by the distance of samples calculated using the normalized count values.
+3. What effect and implications has the p-value selection in the expression results?
+- P value indicates the probability that a fold change as strong as the observed one or even stronger, assuming the null hypothesis is correct.
+4. What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant?
+- In multiple testing, some genes will end up with significant p-value just by chance, leading to false positives. Q-value, or adjust p-value, is calculated as false discovery rate. Q-value should be used.
+5. Do you need any normalization step? What would you normalize against? Does DESeq do it?
+- Normalization is required and is performed internally in DESeq. Data can be normalized by library size, gene length, etc.
+6. What would you do to increase the statistical power of your expression analysis?
+- Obtain more data from more replicates. Increase significance level to increase the probability of rejecting null hypothesis, thus reduce the risk or type II errors.
