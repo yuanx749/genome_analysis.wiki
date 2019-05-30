@@ -35,3 +35,11 @@ The [report](https://github.com/yuanx749/genome_analysis/blob/master/res/report.
 ![QUAST](https://github.com/yuanx749/genome_analysis/blob/master/res/quast.png)
 ![mummer](https://github.com/yuanx749/genome_analysis/blob/master/res/out.png)
 In the dotplot, the forward and reverse matches are displayed red and blue respectively. Perfect alignment will display as a red diagonal. Typically, the pattern in the graph indicates relocation. However, since prokaryotic genome is circular, and the beginning can be selected arbitrarily, these two assemblies are consistent with each other.
+## Q & A
+### Assembly evaluation
+1. What do measures like N50, N90, etc. mean? How can they help you evaluate the quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
+- N50/N90 is the sequence length of the shortest contig at 50%/90% of the total genome length. Generally, large N50/N90 suggests good quality, but other metrics should also be considered to compare results from different tools. There is not a magic rule of thumb to select the best assembly.
+2. How does your assembly compare with the reference assembly? What can have caused the differences?
+- See results and discussion.
+3. Why do you think your assembly is better/worse than the public one?
+- My assembly is comparable to the public one. Since prokaryotic genome is much simpler than eukaryotic, results are very similar although using different assembly software.
