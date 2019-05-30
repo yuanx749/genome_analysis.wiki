@@ -1,5 +1,5 @@
 - [Project plan](https://github.com/yuanx749/genome_analysis/wiki/Project-plan)
-- Analyses
+- [Analyses](https://github.com/yuanx749/genome_analysis/wiki/Analyses)
   - [Assembly](https://github.com/yuanx749/genome_analysis/wiki/Assembly)
   - [Assembly quality assessment](https://github.com/yuanx749/genome_analysis/wiki/Assembly-quality-assessment)
   - [Synteny comparison](https://github.com/yuanx749/genome_analysis/wiki/Synteny-comparison)
