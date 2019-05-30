@@ -18,7 +18,7 @@ stopOnReadQuality=false \
 ## Results and discussion
 I got 8 contigs with total length 2794451 bp, the longest one of which has 2577733 bp. Contig 1 covers over 90% of the whole assembly. Compared with the the paper, the authors got 2 contigs, one of which has 2569357 bp. The small difference is because they conducted assembly with HGAP3. The file contigs.fasta is used in downstream analysis.
 ## Q & A
-### Genome and Metagenome Assembly
+### Genome Assembly
 1. What information can you get from the plots and reports given by the assembler?
 - Histogram of read lengths, the histogram or k-mers in the raw and corrected reads, the summary of corrected data, summary of overlaps, and the summary of contig lengths.
 2. What intermediate steps generate informative output about the assembly?
