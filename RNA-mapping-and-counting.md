@@ -39,7 +39,7 @@ htseq-count -f bam -s reverse -t CDS -i ID \
 
 Library preparation was performed with the Illumina TruSeq Stranded total RNA kit. According to this [document](https://support.illumina.com/content/dam/illumina-support/documents/documentation/chemistry_documentation/samplepreps_truseq/truseq-stranded-total-rna-workflow/truseq-stranded-total-rna-workflow-reference-1000000040499-00.pdf), the first read is mapped to the non-coding strand, and the second read is mapped to the coding strand. As a result, **-s reverse** was used in my code. This was also consistent with the setting in the paper. In featureCounts, **-s 2** option was used to mean reversely stranded, counting only the reads mapped to the correct strand.
 
-I discovered that the techinal replicates files of RNA reads were actually identical, so I discarded half of the BAM files (around 3GB of one file) to save space.
+I discovered that the technical replicates files of RNA reads were actually identical, so I discarded half of the BAM files (around 3GB of one file) to save space.
 ## Results and discussion
 The percentage of reads mapped back to the genome is shown below.
 
@@ -52,3 +52,27 @@ The percentage of reads mapped back to the genome is shown below.
 | ERR2036633 | 99.87%    |
 
 Percentage difference could be caused by different conditions of experiments. These numbers are not very meaningful since some reads with low alignment score are skipped by HTSeq.
+## Q & A
+### Mapping
+1. What percentage of your reads map back to your contigs? Why do you think that is?
+- Samples from the same culture have similar mapping percentage while samples from different culture have different percentage. The max score option in BWA-MEM affects the percentage. Even though nearly 100% reads are mapped back, many of them have low mapping scores. Lower mapping rate in mineral sample could be caused by contamination.
+2. What potential issues can cause mRNA reads not to map properly to gene in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
+- Base/read quality, nucleotide content, PCR artifacts, 3’ and 5’ biases, base distribution, insert size distribution, coverage distribution. Eukaryotic genomes contain introns separating exons, and many repetitive regions.
+3. What percentage of reads map to genes?
+- From the output for HTSeq, roughly 10% of total reads map to genes.
+4. How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?
+- Around 0.8 million reads in continuous samples do not map, but up to 2 million reads in mineral samples do not map. It means they cannot be assigned to CDS. Pair-end sequencing data have better accuracy.
+5. What do you interpret from your reads coverage differences across the genome?
+- Read coverage differences across the genome result from differential expression of different genes.
+6. Do you see big differences between replicates?
+- There are small differences between biological replicates. The two technical replicated provided by the paper are actually identical.
+### Post-mapping analyses
+1. What is the structure of a SAM file, and how does it relate to a BAM file?
+- SAM file has a format consisting of a header and an alignment section with 11 mandatory fields. BAM file is its binary compressed version.
+2. What is the structure of vcf and bcf files?
+- VCF file has a format contains a header and 8 mandatory columns in body. BCF is its binary version.
+3. What is the difference between the variant quality, the mapping quality and the fastq quality?
+- They are calculated in a similar way but based on different error probabilities.
+### Read counting
+1. What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?
+- The distribution per gene across sample differ among different genes. Some genes have large variance. Most genes are expressed, having counts greater than 0. The counts indicating expression depend on the the research objects are rare or common genes.
