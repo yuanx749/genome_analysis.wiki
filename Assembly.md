@@ -17,3 +17,23 @@ stopOnReadQuality=false \
 - -pacbio-raw: technology
 ## Results and discussion
 I got 8 contigs with total length 2794451 bp, the longest one of which has 2577733 bp. Contig 1 covers over 90% of the whole assembly. Compared with the the paper, the authors got 2 contigs, one of which has 2569357 bp. The small difference is because they conducted assembly with HGAP3. The file contigs.fasta is used in downstream analysis.
+## Q & A
+### Genome and Metagenome Assembly
+1. What information can you get from the plots and reports given by the assembler?
+- Histogram of read lengths, the histogram or k-mers in the raw and corrected reads, the summary of corrected data, summary of overlaps, and the summary of contig lengths.
+2. What intermediate steps generate informative output about the assembly?
+- Correction, trimming and assembly.
+3. How many contigs do you expect? How many do you obtain?
+- At least one contig. 8 contigs are obtained.
+4. What is the difference between a 'contig' and a 'unitig'?
+- Contigs is a set of overlapping DNA segments that represent a consensus region of DNA. Unitig is contig that split at alternate paths in the graph.
+5.  What is the difference between a 'contig' and a 'scaffold'?
+- Scaffold consists of contigs separated by gaps of known length using information from pair-end sequencing.
+6. What are the kmers? What kmer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big kmer?
+- A k-mer is a contiguous sequence of k bases. The kmer size depends on the read length and the read depth. Small kmer increases the chance of construct the graph but also increase the path ambiguities and graph complexity. Big kmer decrease the number of path but may result in disjoint parts in the graph.
+7. Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
+- Replace the original noisy read sequences with consensus sequences computed from overlapping reads.
+8. How different do different assemblers perform for the same data?
+- They may use different algorithms (overlap graph and de Bruijn graph).
+9. Can you see any other letter appart from AGTC in your assembly? If so, what are those?
+- No. There are other letters in IUPAC nucleotide code representing gap or multiple alternatives in a position.
