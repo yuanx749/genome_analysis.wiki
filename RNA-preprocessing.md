@@ -44,3 +44,23 @@ The main purpose of trimming is to remove adapters which will lead to mapping er
 before                                                                            |after
 ----------------------------------------------------------------------------------|----------
 ![FastQC](https://github.com/yuanx749/genome_analysis/blob/master/res/before.png) | ![FastQC](https://github.com/yuanx749/genome_analysis/blob/master/res/after.png)
+
+## Q & A
+### Reads quality control
+1. What is the structure of a FASTQ file?
+- Four lines including a sequence identifier with information about the sequencing run and the cluster, the sequence, a separator a plus sign, the base call quality scores.
+2. How is the quality of the data stored in the FASTQ files? How are paired reads identified?
+- Quality score for each base is represented as an ASCII character. Two reads in a read pair are store in two seperate files, having the same prefix in the first line, identified as the first or second read by suffix 1 or 2. 
+3. How is the quality of your data?
+- RNAseq reads have low quality before trimming, according to the red crosses on several metrics in the FastQC reports. 
+4. What can generate the issues you observe in your data? Can these cause any problems during subsequent analyses?
+- The existence of the adapter, possible contamination in experiments.
+### Reads preprocessing
+1. How many reads have been discarded after trimming?
+- Less than 1% RNA reads were discarded. In the trimming process of CANU of DNA reads, only 8772 reads survive from 215276 input reads.
+2. How can this affect your future analyses and results?
+- Trimming RNA reads increases the accuracy of RNA mapping and counting. Most DNA reads deleted are reads with no overlaps, so they have no effect on assembly.
+3. How is the quality of your data after trimming?
+- Although some metrics still have low quality, total quality is improved.
+4. What do the LEADING, TRAILING and SLIDINGWINDOW options do?
+- LEADING cuts bases off the start of a read if below a threshold quality. TRAILING cuts bases off the end of a read if below a threshold quality. SLIDINGWINDOW performs a sliding window trimming, cutting once the average quality within the window falls below a threshold. The different processing steps occur in the order in which the steps are specified on the command line. 
