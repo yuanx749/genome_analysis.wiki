@@ -12,4 +12,6 @@
   - [Comparative genomics (extra)](https://github.com/yuanx749/genome_analysis/wiki/Comparative-genomics)
   - [Identification of other sequences (extra)](https://github.com/yuanx749/genome_analysis/wiki/Identification-of-other-sequences)
 - [Questions and answers](https://github.com/yuanx749/genome_analysis/wiki/Questions-and-answers)
+- [References](https://github.com/yuanx749/genome_analysis/wiki/References)
 - [Logs](https://github.com/yuanx749/genome_analysis/wiki/Logs)
+- [General thoughts](https://github.com/yuanx749/genome_analysis/wiki/General-thoughts)
