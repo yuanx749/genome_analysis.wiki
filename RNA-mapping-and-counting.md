@@ -37,7 +37,7 @@ htseq-count -f bam -s reverse -t CDS -i ID \
 - -t: feature type (3rd column in GFF file) to be used
 - -i: GFF attribute to be used as feature ID
 
-Library preparation was performed with the Illumina TruSeq Stranded total RNA kit. According to this [document](https://support.illumina.com/content/dam/illumina-support/documents/documentation/chemistry_documentation/samplepreps_truseq/truseq-stranded-total-rna-workflow/truseq-stranded-total-rna-workflow-reference-1000000040499-00.pdf), the first read is mapped to the non-coding strand, and the second read is mapped to the coding strand. As a result, **-s reverse** was used in my code. This was also consistent with the setting in the paper. In featureCounts, **-s 2** option was used to mean reversely stranded, counting only the reads mapped to the correct strand.
+Library preparation was performed with the Illumina TruSeq Stranded total RNA kit. According to this [document](https://support.illumina.com/content/dam/illumina-support/documents/documentation/chemistry_documentation/samplepreps_truseq/truseq-stranded-total-rna-workflow/truseq-stranded-total-rna-workflow-reference-1000000040499-00.pdf), the first read is mapped to the non-coding (antisense) strand, and the second read is mapped to the coding (sense) strand. As a result, **-s reverse** was used in my code. This was also consistent with the setting in the paper. In featureCounts, **-s 2** option was used to mean reversely stranded, counting only the reads mapped to the correct strand.
 
 I discovered that the technical replicates files of RNA reads were actually identical, so I discarded half of the BAM files (around 3GB of one file) to save space.
 ## Results and discussion
