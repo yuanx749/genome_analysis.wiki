@@ -80,11 +80,16 @@ genome_analysis/
 │   └── 06_comparison
 │       └── 01-blastn
 ├── code
+│   ├── blast.sh
 │   ├── bwa.sh
 │   ├── canu.sh
+│   ├── deseq2.R
 │   ├── fastqc1.sh
 │   ├── fastqc2.sh
 │   ├── htseq.sh
+│   ├── mummer.sh
+│   ├── parse.py
+│   ├── plot.R
 │   ├── prokka.sh
 │   ├── quast.sh
 │   └── trimmometric.sh

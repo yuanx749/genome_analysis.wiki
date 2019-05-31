@@ -34,7 +34,7 @@ The number of predicted genes and CDS are similar to the numbers from the paper.
 EggNOGmapper predicted 1800 functional genes on contig 1. Result can be viewed in this link: http://eggnogdb.embl.de/#/app/emapper?jobname=MM_cr4caK.
 ### Annotation
 1. What types of features are detected by the software? Which ones are more reliable a priori?
-- CDS (coding sequence), tRNA, rRNA, signal peptides, etc. If the input genome is eukaryote, exon, UTR could be detected. tRNA and rRNA are more reliable because of their high conservation across species and relative short and simple structures.
+- CDS (coding sequence), tRNA, rRNA, signal peptides, etc. If the input genome is eukaryote, exon, UTR could be detected. tRNA and rRNA are more reliable because of their high conservation across species and relative short sequences and simple structures.
 2. How many features of each kind are detected in your contigs? Do you detect the same number of features than the authors? How do they differ?
 - See results and discussion.
 3. Why is more difficult to do the functional annotation in eukaryotic genomes?
