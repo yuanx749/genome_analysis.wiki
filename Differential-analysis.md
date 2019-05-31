@@ -21,7 +21,7 @@ Rapid attachment to the mineral surface is critical in biomining. Bacterial use 
 1. If your expression results differ from those in the published article, why could it be?
 - It could be due to low assembly quality, inaccurate annotations, mapping errors, lack of normalization.
 2. How do the different samples and replicates cluster together?
-- They are cluster together by similarity, which is represented by the distance of samples calculated using the normalized count values.
+- They are clustered together by similarity, which is represented by the distance of samples calculated using the normalized count values.
 3. What effect and implications has the p-value selection in the expression results?
 - P value indicates the probability that a fold change as strong as the observed one or even stronger, assuming the null hypothesis is correct.
 4. What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant?
